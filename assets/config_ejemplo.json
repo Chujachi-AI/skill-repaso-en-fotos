@@ -1,0 +1,18 @@
+{
+  "carpeta_fotos": "fotos",
+  "principal": "",
+  "orden": [],
+  "recortes": {},
+  "mover": {},
+  "texto": {
+    "arriba": "REPASO 2026",
+    "frase_ligera": "",
+    "frase_fuerte": "",
+    "nombre": "",
+    "firma_png": "",
+    "logo_png": ""
+  },
+  "audio": "",
+  "look": true,
+  "salida": "salida"
+}
